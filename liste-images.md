@@ -1,6 +1,6 @@
 # Liste des images
 
-49 images à placer dans le dossier `images/`, avec exactement ces noms (minuscules, extension .jpg).
+48 images à placer dans le dossier `images/`, avec exactement ces noms (minuscules, extension .jpg).
 
 Commencer par les 6 images indispensables.
 
@@ -38,14 +38,13 @@ Commencer par les 6 images indispensables.
 | chaussures-etape8.jpg | Boîte à chaussures, étape 8 : Finaliser | Recommandée | Paysage 4:3, 800 px |
 | tissu-couverture.jpg | Sac en tissu : le résultat fini | Indispensable | Paysage 4:3, 1200 px |
 | tissu-materiel.jpg | Sac en tissu : tout le matériel posé à plat, vu du dessus | Recommandée | Paysage 4:3, 1200 px |
-| tissu-etape1.jpg | Sac en tissu, étape 1 : Couper le tissu | Recommandée | Paysage 4:3, 800 px |
-| tissu-etape2.jpg | Sac en tissu, étape 2 : Préparer les coulisses | Recommandée | Paysage 4:3, 800 px |
-| tissu-etape3.jpg | Sac en tissu, étape 3 : Coudre les coulisses | Recommandée | Paysage 4:3, 800 px |
-| tissu-etape4.jpg | Sac en tissu, étape 4 : Plier en deux | Recommandée | Paysage 4:3, 800 px |
-| tissu-etape5.jpg | Sac en tissu, étape 5 : Coudre les côtés | Recommandée | Paysage 4:3, 800 px |
-| tissu-etape6.jpg | Sac en tissu, étape 6 : Retourner | Recommandée | Paysage 4:3, 800 px |
-| tissu-etape7.jpg | Sac en tissu, étape 7 : Passer les cordons | Recommandée | Paysage 4:3, 800 px |
-| tissu-etape8.jpg | Sac en tissu, étape 8 : Fermer | Recommandée | Paysage 4:3, 800 px |
+| tissu-etape1.jpg | Sac en tissu, étape 1 : Découper un cercle | Recommandée | Paysage 4:3, 800 px |
+| tissu-etape2.jpg | Sac en tissu, étape 2 : Marquer les fentes | Recommandée | Paysage 4:3, 800 px |
+| tissu-etape3.jpg | Sac en tissu, étape 3 : Couper les fentes | Recommandée | Paysage 4:3, 800 px |
+| tissu-etape4.jpg | Sac en tissu, étape 4 : Passer le cordon | Recommandée | Paysage 4:3, 800 px |
+| tissu-etape5.jpg | Sac en tissu, étape 5 : Ramener les deux bouts | Recommandée | Paysage 4:3, 800 px |
+| tissu-etape6.jpg | Sac en tissu, étape 6 : Poser le cadeau | Recommandée | Paysage 4:3, 800 px |
+| tissu-etape7.jpg | Sac en tissu, étape 7 : Tirer et nouer | Recommandée | Paysage 4:3, 800 px |
 | furoshiki-couverture.jpg | Furoshiki : le résultat fini | Indispensable | Paysage 4:3, 1200 px |
 | furoshiki-materiel.jpg | Furoshiki : tout le matériel posé à plat, vu du dessus | Recommandée | Paysage 4:3, 1200 px |
 | furoshiki-etape1.jpg | Furoshiki, étape 1 : Le nœud plat (ma-musubi) | Recommandée | Paysage 4:3, 800 px |
